@@ -9,18 +9,18 @@ What follows is a list of categories to start from, they also set the tone of wh
 | Initialization | Initial state, configuration and dependencies |
 | Lifecycle | Spawning, activation, deactivation, death and destruction |
 | State | Gameplay states and state transitions |
-| Attributes | Health, stamina, mana and other gameplay statistics |
+| Attributes | Health, stamina, mana, etc... |
 | Input | Input bindings, actions and input processing |
-| Movement | Locomotion, velocity, acceleration and movement constraints |
-| Collision | Collision detection, overlaps and physical interaction boundaries |
-| Camera | Camera positioning, orientation and behaviour |
+| Movement | Velocity, acceleration, etc... |
+| Collision | Collision detection, overlaps, etc... |
+| Camera | Camera positioning, orientation and behavior |
 | Targeting | Target acquisition, selection and tracking |
-| Combat | Attacks, offensive abilities and damage output |
+| Combat | Attacking, defending, healing, etc... |
 | Inventory | Item storage, retrieval and capacity management |
 | Equipment | Equipping, unequipping and managing equipped items |
 | Visuals | Visual representation, materials and cosmetic configuration |
 | Animation | Animation states, transitions and playback |
-| Effects | Particles, visual effects and transient presentation |
-| Audio | Sound playback and auditory feedback |
-| Networking | Replication and network-specific behaviour |
-| Debug | Diagnostic information and development utilities |
+| Effects | Particles, visual effects, etc... |
+| Audio | Things you can hear... |
+| Networking | Replication and network-specific behavior |
+| Debug | Anything to help find the bug |
