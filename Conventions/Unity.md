@@ -1,8 +1,9 @@
 # Unity Conventions
 
 ## Naming Conventions
+
 | Element | Convention | Example |
-|---|---|---|
+| --- | --- | --- |
 | Namespace | PascalCase | `Assets.Scripts.Player` |
 | Class / struct / enum | PascalCase | `AttackLogic` |
 | Interface | `I` + PascalCase | `IDamageable` |
@@ -19,6 +20,7 @@
 | Enum value | PascalCase | `Idle`, `Chase`, `Attack` |
 
 **Boolean** fields and properties should read naturally as questions or states.
+
 ```cs
 private bool _isGrounded;
 private bool _canTakeDamage;
@@ -26,6 +28,7 @@ private bool _hasTarget;
 ```
 
 ## Script Structure
+
 1. Static readonly field
 2. Constants
 3. Serialized private fields
@@ -44,6 +47,7 @@ Unity lifecycle methods should follow the [Event function execution order](https
 Other methods should be alphabetically sorted.
 
 Class members should be sorted per datatype.  
+
 1. Unity types
 2. Custom types
 3. Basic types
